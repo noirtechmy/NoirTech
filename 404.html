@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found — NoirTech</title>
+<meta name="robots" content="noindex,follow">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F1EA; --bg2:#FFFFFF; --line:#D8D3C8;
+  --fg:#141414; --fg2:#5A5650; --fg3:#7A756C;
+  --amber:#F2B544; --amber-d:#D9A033;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);background:var(--bg);color:var(--fg);
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:48px 20px;text-align:center;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.code{
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--fg3);margin-bottom:22px;
+}
+.pip{width:150px;height:150px;display:block;margin:0 auto 26px}
+h1{
+  font-size:clamp(26px,5vw,38px);font-weight:800;letter-spacing:-.035em;
+  line-height:1.12;margin-bottom:14px;
+}
+p.lead{
+  font-size:16px;line-height:1.65;color:var(--fg2);
+  max-width:46ch;margin:0 auto 32px;
+}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:600;padding:12px 22px;min-height:46px;
+  border-radius:9px;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .25s cubic-bezier(.16,1,.3,1);
+}
+.btn:hover{transform:translateY(-1px)}
+.b-solid{background:var(--amber);color:#141414;border:1px solid var(--amber-d)}
+.b-solid:hover{background:#E5A832;border-color:#C8922A}
+.b-line{background:transparent;color:var(--fg2);border:1px solid var(--line)}
+.b-line:hover{color:var(--fg);border-color:var(--fg3)}
+.links{margin-top:38px;display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+.links a{font-size:14px;color:var(--fg3);transition:color .2s}
+.links a:hover{color:var(--fg)}
+.chars{
+  margin-top:44px;font-size:12px;line-height:1.6;color:var(--fg3);max-width:52ch;
+}
+@media(max-width:520px){.pip{width:124px;height:124px}}
+</style>
+</head>
+<body>
+
+  <p class="code">Error 404</p>
+
+  <img class="pip" src="/images/mascots/NoirTech_Pip_Oops.svg"
+       alt="Pip, the NoirTech owl mascot, looking embarrassed" width="150" height="150">
+
+  <h1>Oops, this page doesn&rsquo;t exist.</h1>
+
+  <p class="lead">Pip went looking and came back with nothing. The link may be out of date, or the page may have moved.</p>
+
+  <div class="btns">
+    <a class="btn b-solid" href="/">Back to home</a>
+    <a class="btn b-line" href="/projects.html">See our work</a>
+  </div>
+
+  <nav class="links" aria-label="Site">
+    <a href="/#about">About</a>
+    <a href="/#services">Services</a>
+    <a href="/projects.html">Work</a>
+    <a href="/#book">Book a call</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+
+  <p class="chars">Nox, Pip and Atuk are NoirTech characters. &copy; 2026 Noir Digital Enterprise (NoirTech).</p>
+
+</body>
+</html>
